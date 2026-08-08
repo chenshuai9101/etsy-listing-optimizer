@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Runtime data
+*.db
+*.db-shm
+*.db-wal
